@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Food Restaurant - المنيو</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2 class="brand-name">Fast Food Restaurant</h2>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="menu.html">المنيو</a></li>
+                <li><a href="contact.html">الفروع والتواصل</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>قائمة الطعام</h2>
+            <div class="filter-bar">
+                <button type="button" class="filter-btn active" data-category="all">الكل</button>
+                <button type="button" class="filter-btn" data-category="burger">برغر</button>
+                <button type="button" class="filter-btn" data-category="sides">مقبلات</button>
+                <button type="button" class="filter-btn" data-category="grill">المشاوي</button>
+                <button type="button" class="filter-btn" data-category="drinks">المشروبات</button>
+            </div>
+
+            <div class="items-grid">
+                <div class="item-box" data-category="burger">
+                    <img src="images/images1.jpg" alt="كلاسيك برغر">
+                    <h3>كلاسيك برغر</h3>
+                    <p>لحم بقري مشوي مع خس وصوص خاص</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$5.00</span>
+                        <button type="button" class="buy-btn" data-item="كلاسيك برغر ($5.00)">اطلب الآن</button>
+                    </div>
+                </div>
+                <div class="item-box" data-category="burger">
+                    <img src="images/images2.jpg" alt="كرانشي تشكن">
+                    <h3>كرانشي تشكن</h3>
+                    <p>صدر دجاج مقرمش مع جبنة شيدر.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$5.50</span>
+                        <button type="button" class="buy-btn" data-item="كرانشي تشكن ($5.50)">اطلب الآن</button>
+                    </div>
+                </div>
+                <div class="item-box" data-category="sides">
+                    <img src="images/images3.jpg" alt="بطاطس مقرمشة">
+                    <h3>بطاطس مقرمشة</h3>
+                    <p>بطاطس ذهبية متبلة بالملح.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$2.50</span>
+                        <button type="button" class="buy-btn" data-item="بطاطس مقرمشة ($2.50)">اطلب الآن</button>
+                    </div>
+                </div>
+                <div class="item-box" data-category="burger">
+                    <img src="images/images4.jpg" alt="دبل تشيز برغر">
+                    <h3>دبل تشيز برغر</h3>
+                    <p>شريحتان لحم مع جبنة شيدر ذائبة.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$6.75</span>
+                        <button type="button" class="buy-btn" data-item="دبل تشيز برغر ($6.75)">اطلب الآن</button>
+                    </div>
+                </div>
+                <div class="item-box" data-category="burger">
+                    <img src="images/images5.jpg" alt="سبايسي برغر">
+                    <h3>سبايسي برغر</h3>
+                    <p>برغر دجاج حار مع هالبينو.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$5.75</span>
+                        <button type="button" class="buy-btn" data-item="سبايسي برغر ($5.75)">اطلب الآن</button>
+                    </div>
+                </div>
+                <div class="item-box" data-category="burger">
+                    <img src="images/images6.jpg" alt="مشروم برغر">
+                    <h3>مشروم برغر</h3>
+                    <p>لحم بقري مع فطر مشوي وصوص كريمي.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$6.25</span>
+                        <button type="button" class="buy-btn" data-item="مشروم برغر ($6.25)">اطلب الآن</button>
+                    </div>
+                </div>
+                <div class="item-box" data-category="sides">
+                    <img src="images/images7.jpg" alt="ناغتس دجاج">
+                    <h3>ناغتس دجاج (6 قطع)</h3>
+                    <p>قطع دجاج مقرمشة مع صوص اختياري.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$3.75</span>
+                        <button type="button" class="buy-btn" data-item="ناغتس دجاج (6 قطع) ($3.75)">اطلب الآن</button>
+                    </div>
+                </div>
+                <div class="item-box" data-category="sides">
+                    <img src="images/images8.jpg" alt="حلقات بصل">
+                    <h3>حلقات بصل</h3>
+                    <p>حلقات بصل مقلية ومقرمشة.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$3.00</span>
+                        <button type="button" class="buy-btn" data-item="حلقات بصل ($3.00)">اطلب الآن</button>
+                    </div>
+                </div>
+                <div class="item-box" data-category="sides">
+                    <img src="images/images9.jpg" alt="بطاطس بالجبنة">
+                    <h3>بطاطس بالجبنة</h3>
+                    <p>بطاطس مقلية مغطاة بصوص الجبن.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$4.00</span>
+                        <button type="button" class="buy-btn" data-item="بطاطس بالجبنة ($4.00)">اطلب الآن</button>
+                    </div>
+                </div>
+
+                <div class="item-box" data-category="drinks">
+                    <img src="images/cola1.jpg" alt="كولا باردة">
+                    <h3>كولا باردة</h3>
+                    <p>مشروب غازي مثلج.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$1.50</span>
+                        <button type="button" class="buy-btn" data-item="كولا باردة ($1.50)">اطلب الآن</button>
+                    </div>
+                </div>
+                <div class="item-box" data-category="drinks">
+                    <img src="images/cola2.jpg" alt="عصير برتقال طازج">
+                    <h3>عصير برتقال طازج</h3>
+                    <p>برتقال طبيعي معصور يومياً.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$2.50</span>
+                        <button type="button" class="buy-btn" data-item="عصير برتقال طازج ($2.50)">اطلب الآن</button>
+                    </div>
+                </div>
+                <div class="item-box" data-category="drinks">
+                    <img src="images/cola3.jpg" alt="ليمون بالنعناع">
+                    <h3>ليمون بالنعناع</h3>
+                    <p>ليمون منعش مع أوراق نعناع.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$2.25</span>
+                        <button type="button" class="buy-btn" data-item="ليمون بالنعناع ($2.25)">اطلب الآن</button>
+                    </div>
+                </div>
+                <div class="item-box" data-category="drinks">
+                    <img src="images/cola4.jpg" alt="مياه معدنية">
+                    <h3>مياه معدنية</h3>
+                    <p>زجاجة مياه باردة.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$1.00</span>
+                        <button type="button" class="buy-btn" data-item="مياه معدنية ($1.00)">اطلب الآن</button>
+                    </div>
+                </div>
+
+                <div class="item-box" data-category="grill">
+                    <img src="images/grill1.jpg" alt="شيش طاووق">
+                    <h3>شيش طاووق</h3>
+                    <p>قطع دجاج متبلة ومشوية على الفحم.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$8.50</span>
+                        <button type="button" class="buy-btn" data-item="شيش طاووق ($8.50)">اطلب الآن</button>
+                    </div>
+                </div>
+                <div class="item-box" data-category="grill">
+                    <img src="images/grill2.jpg" alt="كباب لحم">
+                    <h3>كباب لحم</h3>
+                    <p>أسياخ كباب لحم بقري مشوية.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$9.50</span>
+                        <button type="button" class="buy-btn" data-item="كباب لحم ($9.50)">اطلب الآن</button>
+                    </div>
+                </div>
+                <div class="item-box" data-category="grill">
+                    <img src="images/grill3.jpg" alt="نصف دجاجة مشوية">
+                    <h3>نصف دجاجة مشوية</h3>
+                    <p>دجاجة مشوية بتتبيلة خاصة مع ثوم.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$7.50</span>
+                        <button type="button" class="buy-btn" data-item="نصف دجاجة مشوية ($7.50)">اطلب الآن</button>
+                    </div>
+                </div>
+                <div class="item-box" data-category="grill">
+                    <img src="images/grill4.jpg" alt="مشكل مشاوي">
+                    <h3>مشكل مشاوي</h3>
+                    <p>تشكيلة كباب وشيش طاووق وريش.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$14.50</span>
+                        <button type="button" class="buy-btn" data-item="مشكل مشاوي ($14.50)">اطلب الآن</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="popup-order" class="popup-bg" aria-hidden="true">
+        <div class="popup-card">
+            <div class="popup-top">
+                <h3>إتمام الطلب</h3>
+                <button type="button" id="popup-close" class="popup-close-btn">إغلاق</button>
+            </div>
+            <p id="chosen-item" class="chosen-label"></p>
+            <form id="form-order">
+                <label for="buyer-name">الاسم</label>
+                <input type="text" id="buyer-name" required>
+
+                <label for="buyer-phone">رقم الهاتف</label>
+                <input type="tel" id="buyer-phone" required>
+
+                <label for="buyer-email">البريد الإلكتروني</label>
+                <input type="email" id="buyer-email" required>
+
+                <label for="buyer-address">عنوان التوصيل</label>
+                <textarea id="buyer-address" rows="3" required></textarea>
+
+                <button type="submit" class="action-btn">تأكيد الطلب</button>
+                <p id="order-status" class="status-msg"></p>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <h4>Fast Food Restaurant - المشروع النهائي</h4>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

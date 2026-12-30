@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Food Restaurant - الرئيسية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2 class="brand-name">Fast Food Restaurant</h2>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="menu.html">المنيو</a></li>
+                <li><a href="contact.html">الفروع والتواصل</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner-box">
+            <div class="banner-slider">
+                <div class="banner-slide active">
+                    <img src="images/slide1.jpg" alt="برغر طازج">
+                    <div class="banner-text">
+                        <h3>برغر طازج على الفحم</h3>
+                        <p>نكهات مميزة ومكونات طازجة يومياً</p>
+                    </div>
+                </div>
+                <div class="banner-slide">
+                    <img src="images/slide3.jpg" alt="وجبات سريعة">
+                    <div class="banner-text">
+                        <h3>بطاطس ومقبلات مقرمشة</h3>
+                        <p>أطباق محضرة بعناية لتناسب ذوقك</p>
+                    </div>
+                </div>
+                <div class="banner-slide">
+                    <img src="images/slide2.jpg" alt="مشاوي متنوعة">
+                    <div class="banner-text">
+                        <h3>عروض يومية مميزة</h3>
+                        <p>اطلب وجبتك الآن واستمتع بأسرع توصيل</p>
+                    </div>
+                </div>
+
+                <button type="button" class="arrow-btn prev" id="btn-prev" aria-label="السابق">‹</button>
+                <button type="button" class="arrow-btn next" id="btn-next" aria-label="التالي">›</button>
+            </div>
+
+            <h1>وجبات سريعة بطعم مميز</h1>
+            <p>برغر طازج، بطاطس مقرمشة، وعروض يومية تناسب الجميع</p>
+            <a href="menu.html" class="action-btn">تصفح المنيو</a>
+        </section>
+
+        <section>
+            <h2>أبرز العروض</h2>
+            <div class="items-grid">
+                <div class="item-box">
+                    <h3>عرض الغداء</h3>
+                    <p>برغر دجاج + بطاطس + مشروب</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$6.50</span>
+                        <button type="button" class="buy-btn" data-item="عرض الغداء ($6.50)">اطلب الآن</button>
+                    </div>
+                </div>
+                <div class="item-box">
+                    <h3>عرض العائلة</h3>
+                    <p>4 ساندويشات + بطاطس كبيرة + 4 مشروبات.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$21.00</span>
+                        <button type="button" class="buy-btn" data-item="عرض العائلة ($21.00)">اطلب الآن</button>
+                    </div>
+                </div>
+                <div class="item-box">
+                    <h3>عرض عرسان</h3>
+                    <p>تشيز برغر مزدوج + قطع ناغتس.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$8.00</span>
+                        <button type="button" class="buy-btn" data-item="عرض الليل ($8.00)">اطلب الآن</button>
+                    </div>
+                </div>
+                <div class="item-box">
+                    <h3>عرض التوفير</h3>
+                    <p>2 برغر كلاسيك + بطاطس متوسطة.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$9.50</span>
+                        <button type="button" class="buy-btn" data-item="عرض التوفير ($9.50)">اطلب الآن</button>
+                    </div>
+                </div>
+                <div class="item-box">
+                    <h3>عرض الجمعة</h3>
+                    <p>3 برغر + 6 ناغتس + بطاطس عائلية.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$16.00</span>
+                        <button type="button" class="buy-btn" data-item="عرض الجمعة ($16.00)">اطلب الآن</button>
+                    </div>
+                </div>
+                <div class="item-box">
+                    <h3>عرض وجبة لشخصين</h3>
+                    <p>2 تشيز برغر + 2 بطاطس + 2 مشروب.</p>
+                    <div class="item-bottom">
+                        <span class="item-price">$13.50</span>
+                        <button type="button" class="buy-btn" data-item="عرض الثنائي ($13.50)">اطلب الآن</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="popup-order" class="popup-bg" aria-hidden="true">
+        <div class="popup-card">
+            <div class="popup-top">
+                <h3>إتمام الطلب</h3>
+                <button type="button" id="popup-close" class="popup-close-btn">إغلاق</button>
+            </div>
+            <p id="chosen-item" class="chosen-label"></p>
+            <form id="form-order">
+                <label for="buyer-name">الاسم</label>
+                <input type="text" id="buyer-name" required>
+
+                <label for="buyer-phone">رقم الهاتف</label>
+                <input type="tel" id="buyer-phone" required>
+
+                <label for="buyer-email">البريد الإلكتروني</label>
+                <input type="email" id="buyer-email" required>
+
+                <label for="buyer-address">عنوان التوصيل</label>
+                <textarea id="buyer-address" rows="3" required></textarea>
+
+                <button type="submit" class="action-btn">تأكيد الطلب</button>
+                <p id="order-status" class="status-msg"></p>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <h4>Fast Food Restaurant - المشروع النهائي</h4>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
